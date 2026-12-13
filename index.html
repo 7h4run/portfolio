@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="K. Tharun Raj — Cybersecurity enthusiast focused on web security, bug bounty research and network analysis.">
+<title>K. Tharun Raj | Cybersecurity Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080d12;--panel:#0e171f;--panel2:#111e28;--text:#e8f0f4;--muted:#91a2ad;--green:#70f0b0;--line:#20313c;--cyan:#79d9e8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+nav{position:sticky;top:0;z-index:5;background:rgba(8,13,18,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.navin{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.5px}.brand span{color:var(--green)}.links{display:flex;gap:25px;color:var(--muted);font-size:13px}.links a:hover{color:var(--green)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 12px;border-radius:8px}
+.hero{padding:105px 0 90px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-150px;top:-220px;background:radial-gradient(circle,rgba(112,240,176,.13),transparent 68%);pointer-events:none}
+.eyebrow,.mono{font-family:"DM Mono",monospace;color:var(--green);font-size:12px;letter-spacing:1.5px;text-transform:uppercase}.hero h1{font-size:clamp(42px,7vw,78px);line-height:1.06;letter-spacing:-4px;margin:22px 0 18px;max-width:800px}.hero h1 span{color:var(--green)}.hero p{color:var(--muted);font-size:17px;max-width:650px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 18px;border-radius:8px;font-weight:700;font-size:13px;border:1px solid var(--line);transition:.2s}.btn.primary{background:var(--green);color:#06120d;border-color:var(--green)}.btn:hover{transform:translateY(-2px)}.status{display:inline-flex;align-items:center;gap:8px;color:var(--muted);font:12px "DM Mono";margin-top:38px}.dot{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 12px var(--green)}
+section{padding:76px 0;border-top:1px solid var(--line)}.section-head{margin-bottom:32px}.section-head .mono{margin-bottom:8px}.section-head h2{font-size:32px;letter-spacing:-1.2px;margin:0}.section-head p{color:var(--muted);margin:8px 0 0;max-width:650px}
+.about-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:22px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:25px}.card p{color:var(--muted);margin:0}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:18px}.stat strong{display:block;color:var(--green);font:24px "DM Mono"}.stat span{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.item{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:23px;transition:.2s}.item:hover{border-color:#477d69;transform:translateY(-3px)}.item-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.item h3{margin:0 0 5px;font-size:18px}.item .meta{color:var(--green);font:11px "DM Mono";letter-spacing:.5px}.item p,.item li{color:var(--muted);font-size:13px}.item ul{padding-left:18px;margin:14px 0 0}.taglist{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.tag{font:11px "DM Mono";padding:6px 9px;border:1px solid var(--line);border-radius:6px;color:#b6c7d0;background:#0a131a}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skillbox{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}.skillbox h3{font-size:14px;margin:0 0 12px;color:var(--green)}.skillbox p{color:var(--muted);font-size:13px;margin:0}
+.timeline{display:grid;gap:15px}.timeline .item{position:relative}.timeline .date{font:11px "DM Mono";color:var(--green);margin-bottom:8px}
+.cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.cert{padding:16px 18px;background:var(--panel);border:1px solid var(--line);border-radius:10px;font-size:13px}.cert:before{content:"↗";color:var(--green);margin-right:10px}
+.contact{background:linear-gradient(135deg,#10231e,#0d1820);border:1px solid #29483b;border-radius:18px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:24px}.contact h2{font-size:30px;letter-spacing:-1px;margin:0 0 8px}.contact p{color:var(--muted);margin:0}.contact-links{display:flex;flex-wrap:wrap;gap:10px}
+footer{padding:28px 0;color:var(--muted);font:11px "DM Mono";display:flex;justify-content:space-between;gap:12px}
+@media(max-width:760px){.links{display:none;position:absolute;top:72px;left:0;right:0;padding:18px 22px;background:#0b131a;border-bottom:1px solid var(--line);flex-direction:column;gap:14px}.links.open{display:flex}.menu{display:block}.hero{padding:76px 0 65px}.hero h1{letter-spacing:-2px}.about-grid,.grid,.skills,.cert-grid{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column}section{padding:58px 0}footer{flex-direction:column}}
+</style>
+</head>
+<body>
+<nav><div class="wrap navin"><a class="brand" href="#home">THARUN<span>.</span></a><div class="links" id="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></div><button class="menu" id="menubtn" aria-label="Toggle navigation">Menu</button></div></nav>
+<main id="home">
+<header class="hero"><div class="wrap">
+<div class="eyebrow">Cybersecurity • Web Security • Network Analysis</div>
+<h1>K. Tharun Raj<br><span>Securing the digital world.</span></h1>
+<p>Cybersecurity enthusiast with hands-on experience in web security, independent bug bounty research and network analysis. Curious by nature, driven by practical learning, and always exploring how systems can be made more secure.</p>
+<div class="actions"><a class="btn primary" href="TharunRaj-Resume.pdf" download>↓ Download Resume</a><a class="btn" href="#contact">Get in touch ↗</a></div>
+<div class="status"><span class="dot"></span> BASED IN HYDERABAD, TELANGANA, INDIA</div>
+</div></header>
+
+<section id="about"><div class="wrap"><div class="section-head"><div class="mono">01 / About</div><h2>A little about me</h2></div>
+<div class="about-grid"><div class="card"><p>I’m a Computer Science graduate specializing in Cyber Security, interested in understanding how applications and networks work—and how they can be protected. My practical learning includes vulnerability assessment, reconnaissance, web application testing, packet analysis and hands-on security labs. I enjoy learning through experimentation, CTF challenges and independent research.</p></div><div class="stats"><div class="stat"><strong>100+</strong><span>TryHackMe hands-on labs</span></div><div class="stat"><strong>Top 3%</strong><span>TryHackMe global ranking (as listed in resume)</span></div><div class="stat"><strong>2026</strong><span>B.Tech graduation</span></div><div class="stat"><strong>Web</strong><span>Security focus</span></div></div></div>
+</div></section>
+
+<section id="experience"><div class="wrap"><div class="section-head"><div class="mono">02 / Experience</div><h2>Where I’ve learned by doing</h2></div>
+<div class="timeline">
+<article class="item"><div class="date">MARCH 2026 — JUNE 2026</div><div class="item-top"><div><h3>Cyber Security Intern</h3><div class="meta">CODEC TECHNOLOGIES</div></div></div><ul><li>Conducted vulnerability assessments on web applications using Burp Suite and Nmap.</li><li>Performed reconnaissance and analyzed security findings using OWASP Top 10 methodologies.</li><li>Assisted in identifying, documenting and reporting security vulnerabilities.</li></ul></article>
+<article class="item"><div class="date">INDEPENDENT RESEARCH</div><h3>Bug Bounty Researcher</h3><div class="meta">WEB APPLICATION SECURITY</div><ul><li>Conduct reconnaissance and vulnerability testing on web applications.</li><li>Identified and validated issues including XSS, Broken Access Control (BAC), and authentication and authorization weaknesses.</li><li>Participate in CTF competitions and hands-on security labs.</li></ul></article>
+</div></div></section>
+
+<section id="projects"><div class="wrap"><div class="section-head"><div class="mono">03 / Projects</div><h2>Things I’ve built & explored</h2><p>Practical work focused on understanding systems, traffic and security weaknesses.</p></div>
+<div class="grid">
+<article class="item"><div class="item-top"><h3>Network Traffic Analysis</h3><span class="mono">01</span></div><p>Captured and inspected network traffic to understand network behavior and identify suspicious patterns.</p><ul><li>Captured and analyzed traffic using Wireshark and tcpdump.</li><li>Simulated SYN port scanning using Nmap.</li><li>Configured Snort IDS to monitor network traffic.</li><li>Applied Wireshark filters for packet-level analysis.</li></ul><div class="taglist"><span class="tag">Wireshark</span><span class="tag">tcpdump</span><span class="tag">Nmap</span><span class="tag">Snort</span></div></article>
+<article class="item"><div class="item-top"><h3>Independent Web Security Research</h3><span class="mono">02</span></div><p>Hands-on exploration of web application security through reconnaissance, testing and vulnerability validation.</p><ul><li>Explored XSS and access-control weaknesses.</li><li>Reviewed authentication and authorization behavior.</li><li>Practiced structured testing guided by OWASP concepts.</li></ul><div class="taglist"><span class="tag">Burp Suite</span><span class="tag">OWASP Top 10</span><span class="tag">Recon</span></div></article>
+<article class="item"><div class="item-top"><h3>AI Health & Fitness — Wellnex / NexBuddy</h3><span class="mono">03</span></div><p>A health and fitness application concept combining personalized planning with AI-assisted guidance.</p><ul><li>React-based forms for goals, food preferences, activity and other user inputs.</li><li>Node.js / Express APIs with MongoDB.</li><li>AI-assisted workout and meal-plan features, including a chatbot concept.</li></ul><div class="taglist"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">AI</span></div></article>
+<article class="item"><div class="item-top"><h3>AutoSage</h3><span class="mono">04</span></div><p>Vehicle research and comparison project designed to help users explore vehicle options with AI assistance.</p><div class="taglist"><span class="tag">Web App</span><span class="tag">Gemini</span></div></article>
+<article class="item"><div class="item-top"><h3>Road Lane Detection</h3><span class="mono">05</span></div><p>Machine-learning project focused on detecting lane markings in road imagery or video.</p><div class="taglist"><span class="tag">Machine Learning</span><span class="tag">Computer Vision</span></div></article>
+<article class="item"><div class="item-top"><h3>Sorting Visualizer</h3><span class="mono">06</span></div><p>Interactive project for visualizing how sorting algorithms arrange data step by step.</p><div class="taglist"><span class="tag">Algorithms</span><span class="tag">Visualization</span></div></article>
+<article class="item"><div class="item-top"><h3>To-Do List</h3><span class="mono">07</span></div><p>A lightweight task-list web app built with front-end web technologies.</p><div class="taglist"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div><p style="margin-top:12px"><a href="https://7h4run.github.io/ToDoList/" target="_blank" rel="noopener" style="color:var(--green)">View live project ↗</a></p></article>
+<article class="item"><div class="item-top"><h3>Visual Product Matcher</h3><span class="mono">08</span></div><p>Project exploring visual matching of products using image-based input.</p><div class="taglist"><span class="tag">Visual Search</span><span class="tag">Product Matching</span></div></article>
+</div></div></section>
+
+<section id="skills"><div class="wrap"><div class="section-head"><div class="mono">04 / Toolkit</div><h2>Skills & technologies</h2></div>
+<div class="skills">
+<div class="skillbox"><h3>Security Tools</h3><p>Burp Suite · Nmap · Wireshark · tcpdump · Snort</p></div>
+<div class="skillbox"><h3>Security Concepts</h3><p>OWASP Top 10 · Web Application Security · Linux Privilege Escalation · Networking Fundamentals</p></div>
+<div class="skillbox"><h3>Programming</h3><p>Python · C · JavaScript · HTML · CSS</p></div>
+<div class="skillbox"><h3>Operating Systems</h3><p>Linux · Ubuntu · Windows</p></div>
+<div class="skillbox"><h3>Hands-on Learning</h3><p>CTF competitions · TryHackMe labs · Independent bug bounty research</p></div>
+<div class="skillbox"><h3>Areas of Interest</h3><p>Web security · Vulnerability assessment · Network analysis</p></div>
+</div></div></section>
+
+<section id="education"><div class="wrap"><div class="section-head"><div class="mono">05 / Education</div><h2>Academic background</h2></div>
+<article class="item"><div class="date">2022 — 2026</div><h3>B.Tech — Computer Science & Engineering (Cyber Security)</h3><p>Bharat Institute of Engineering and Technology</p><div class="taglist"><span class="tag">CGPA: 7.54</span><span class="tag">Graduated: June 2026</span></div></article>
+</div></section>
+
+<section id="certifications"><div class="wrap"><div class="section-head"><div class="mono">06 / Certifications</div><h2>Learning never stops</h2></div>
+<div class="cert-grid"><div class="cert">Certified Cybersecurity Educator Professional (CCEP) — Red Team Leaders</div><div class="cert">Practical Ethical Hacking — TCM Security</div><div class="cert">Google IT Security — Google Career Certificates</div><div class="cert">Introduction to Cyber Security — Simplilearn</div></div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="contact"><div><div class="mono">07 / Contact</div><h2>Let’s connect.</h2><p>Interested in cybersecurity opportunities, collaboration or simply talking security? Reach out.</p></div><div class="contact-links"><a class="btn primary" href="mailto:tharunraj152@gmail.com">Email me ↗</a><a class="btn" href="tel:+916302214200">Call ↗</a></div></div></div></section>
+</main>
+<footer class="wrap"><span>© <span id="year"></span> K. Tharun Raj</span><span>BUILT WITH CURIOSITY & COFFEE ☕</span></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menu=document.getElementById('menubtn'), links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+</script>
+</body></html>
